@@ -25,6 +25,7 @@ from app.api.auth import router as auth_router
 from app.api.file_security import router as file_security_router
 from app.api.model_registry import router as model_registry_router
 from app.api.rag_security import router as rag_security_router
+from app.api.red_team import router as red_team_router
 from app.api.security_tests import router as security_tests_router
 from app.api.tool_evaluations import router as tool_evaluations_router
 from app.api.tool_evaluations import runner_router as tool_runner_router
@@ -168,6 +169,7 @@ app.include_router(audit_router)
 app.include_router(auth_router)
 app.include_router(file_security_router)
 app.include_router(rag_security_router)
+app.include_router(red_team_router)
 app.include_router(security_tests_router)
 app.include_router(tool_evaluations_router)
 app.include_router(tool_runner_router)
